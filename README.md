@@ -1,12 +1,12 @@
 # Structure makes quantum circuits trainable [![DOI](https://zenodo.org/badge/1455684352.svg)](https://doi.org/10.5281/zenodo.24182089)
 
-Code and data for the paper *Structure makes quantum circuits trainable* by Wenbo Xie, Ananth Grama and Wojciech Szpankowski (Purdue University).
+Code and data for the paper *Structure makes quantum circuits trainable* by Wenbo Xie, Wojciech Szpankowski and Ananth Grama (Purdue University), arXiv:2611.18378.
 
 | Folder | Contents |
 |---|---|
 | [`sun_large`](sun_large) | CUDA C++ implementation of the sampling-based variance estimator (Algorithm 1 of the paper) for the $\mathrm{SU}(n)$ compound ansatz, simulated on NVIDIA GPUs |
-| [`Source_Data_CSV`](Source_Data_CSV) | Numerical values plotted in Figures 3 and 4 of the paper |
-| `sun_large.zip`, `Source_Data_CSV.zip` | The same two folders as zip archives |
+| [`Source_Data_CSV`](Source_Data_CSV) | Numerical values plotted in Figures 4 and 5 of the paper (arXiv:2611.18378v2) |
+| `sun_large.zip` | The folder `sun_large` as a zip archive |
 
 ## `sun_large`: the sampling-based variance estimator on GPUs
 
@@ -109,10 +109,10 @@ The program prints a summary to the console and writes a CSV file. Lines of the 
 | `var_circuit` | Variance of the per-circuit values across circuits |
 | `wall_seconds` | Running time in seconds |
 
-## `Source_Data_CSV`: data of Figures 3 and 4
+## `Source_Data_CSV`: data of Figures 4 and 5
 
 | File | Contents |
 |---|---|
-| `Fig3.csv` | Figure 3, panels (a) and (b), $n = 2, \dots, 20$: exact variance, lower bound of Equation (12), upper bound of Equation (11) and trivial bound |
-| `Fig4.csv` | Figure 4, $n = 4, \dots, 20$: exact variance, its in-algebra part, lower bound of Equation (12), estimates of Algorithm 1 with their error bars, and numbers of runs |
-| `README.txt` | Definition of every column and the closed-form expressions behind it |
+| `Fig4.csv` | Figure 4, panels (a) and (b), $n = 2, \dots, 20$: exact variance, lower bound (the larger of Equations (12) and (14)) and each of the two, upper bound of Equation (11) and trivial bound |
+| `Fig5.csv` | Figure 5, $n = 4, \dots, 20$: exact variance, its in-algebra part, lower bounds of Equations (12) and (14), estimates of Algorithm 1 with their error bars, and numbers of runs |
+| `README.md` | Definition of every column and the closed-form expressions behind it |
